@@ -1,4 +1,4 @@
-Clear cache CDN:
+Clear CDN cache:
 
 ```bash
 curl -X POST \
