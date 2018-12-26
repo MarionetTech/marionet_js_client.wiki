@@ -7,7 +7,7 @@ curl -X POST \
   -H 'content-type: application/json' \
   -d '{
 "path": [
-"/gh/MarionetTech/marionet_js_client@latest"
+"/gh/MarionetTech/marionet_js_client@latest/marionet.js"
 ]
 }'
 ```
